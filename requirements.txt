@@ -1,0 +1,7 @@
+streamlit
+openai
+tavily-python
+requests
+beautifulsoup4
+python-dotenv
+reportlab
